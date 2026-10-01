@@ -25,7 +25,7 @@ We uphold the "**do no harm**" clause of the Hippocratic Oath. Our services shou
 ## 1.B.4 Key Questions
 A key question to ask is whether our services are first and foremost effective at helping patients and hospital staff during emergencies. A way to measure this is to keep a log of those helped during crises. Another way to measure this is to compare the average workload of hospital staff before adopting our services and afterwards. We aim to reduce the work done and stress experienced by staff, not add to it. 
 
-A second key question is how patient data can be weaponized by bad actors. We are aware that SEHA requires patients to divulge large amounts of information, such as their name, health status, and facial biometrics. Thus, we must ensure that patient data is not shared or requested unless necessary and with the right authorization groups.
+A second key question is how confidentially patient data is stored and whether it can be misused by bad actors. We are aware that SEHA requires patients to divulge large amounts of information, such as their name, health status, and facial biometrics. Thus, we must ensure that patient data is not shared or requested unless necessary and with the right authorization groups.
 
 A final question to ask is whether our technology is accurate. We must ensure that patients' facial features, location, and vitals are detected correctly.
 
