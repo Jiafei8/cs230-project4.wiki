@@ -56,7 +56,7 @@ SEHA's wristbands must quickly and accurately report an individual's ID, medical
 
 ## 1.C.4 – OKR 4 (James Herrera)
 ### 1.C.1.1 OKR 4 Objective and Key Result
-
+SEHA's services must achieve high customer trust and satisfaction. Key stakeholders include hospital administrators who choose to use our services, doctors, and security personnel. Another group to consider is patients, especially those who experience active medical emergencies or go missing during disasters. Customer trust and satisfaction should be measured for every aspect of service: the app, wristbands, facial recognition checkpoints, and administrator and doctor dashboards.
 
 ### 1.C.1.2 OKR 4 Metric(s) with Experiment(s)
 ### 1.C.1.3 OKR 4 Ethical Impact(s)/Issue(s)
