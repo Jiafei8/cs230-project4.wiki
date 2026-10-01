@@ -15,7 +15,7 @@ An example of a use case of our product is during an earthquake. During an earth
 ## 1.B.2 Idea Origination
 Our idea originated from our personal experiences with those who experience chronic health conditions. 
 
-(Elisandra Hampton): My grandmother is 80 years old, has type 2 diabetes, and uses a wheelchair. During the past year, she has experienced crises as a result of low blood sugar, being unable to communicate her needs or stay upright. As a Filipino immigrant, she lacks fluency in English, adding to struggles in verbal communication with healthcare providers. Often, my family has had to take her to the Kaiser Permanente San Leandro Medical Center in San Leandro, a large complex with five floors. Going back to our earthquake scenario, somebody like my grandmother may have problems evacuating to a safe place or not be able to ask for help if she gets lost. As a wheelchair user, elevators will likely be shut down in case of an emergency, leaving her stranded on an upper floor. In a different scenario, if she experiences low blood sugar while visiting the hospital cafeteria, using the restroom, or waiting for her doctor to return, she may not be able to get assistance quickly. With a service like ours, her wristband would easily notify her doctor or nearby security staff about her location and health status. Should her wristband fail, checkpoints around the hospital will also serve as another way for staff to track her down.
+(EH): My grandmother is 80 years old, has type 2 diabetes, and uses a wheelchair. During the past year, she has experienced crises as a result of low blood sugar, being unable to communicate her needs or stay upright. As a Filipino immigrant, she lacks fluency in English, adding to struggles in verbal communication with healthcare providers. Often, my family has had to take her to the Kaiser Permanente San Leandro Medical Center in San Leandro, a large complex with five floors. Going back to our earthquake scenario, somebody like my grandmother may have problems evacuating to a safe place or not be able to ask for help if she gets lost. As a wheelchair user, elevators will likely be shut down in case of an emergency, leaving her stranded on an upper floor. In a different scenario, if she experiences low blood sugar while visiting the hospital cafeteria, using the restroom, or waiting for her doctor to return, she may not be able to get assistance quickly. With a service like ours, her wristband would easily notify her doctor or nearby security staff about her location and health status. Should her wristband fail, checkpoints around the hospital will also serve as another way for staff to track her down.
 
 ## 1.B.3 Purpose/Values/Mission
 SEHA's purpose is to ensure that no patient is left behind during emergencies, whether because they're disabled, can't effectively communicate with health personnel, or simply can't seek assistance when disaster strikes. We seek to relieve the extreme administrative burdens faced by hospitals, should they be short-staffed and unequipped to handle crises. Our mission is to use technology for good, addressing public health concerns and caring for those in need. Aside from assisting patients, we aim to offer our services to hospital administrators.
@@ -30,7 +30,7 @@ A second key question is how confidentially patient data is stored and whether i
 A final question to ask is whether our technology is accurate. We must ensure that patients' facial features, location, and vitals are detected correctly.
 
 # 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
-## 1.C.1 – OKR 1 (Elisandra Hampton) 
+## 1.C.1 – OKR 1 
 ### 1.C.1.1 OKR 1 Objective and Key Result
 SEHA's checkpoints must be designed to accurately identify patients through facial recognition. Key stakeholders include security personnel and doctors who rely on this data to track down patients and get them care. The patients being scanned are another set of key stakeholders, as well as individuals in the background of any scans. We need to ensure that facial recognition is equitable. It should identify people correctly regardless of race, gender, skin tone, disability, or any other traits. 
 
@@ -38,7 +38,7 @@ SEHA's checkpoints must be designed to accurately identify patients through faci
 ### 1.C.1.3 OKR 1 Ethical Impact(s)/Issue(s)
 ### 1.C.1.4 OKR 1 Ethical Safeguards
 
-## 1.C.2 – OKR 2 (Madhusudhan Sharma)
+## 1.C.2 – OKR 2 
 ### 1.C.2.1 OKR 2 Objective and Key Result
 SEHA's wristbands and checkpoints should accurately report a patient's location in a hospital. The service must be effective for hospitals with complex layouts, including those with multiple floors and courtyards. Key stakeholders include security personnel, doctors, and patients who go missing. 
 
@@ -46,7 +46,7 @@ SEHA's wristbands and checkpoints should accurately report a patient's location 
 ### 1.C.2.3 OKR 2 Ethical Impact(s)/Issue(s)
 ### 1.C.2.4 OKR 2 Ethical Safeguards
 
-## 1.C.3 – OKR 3 (Jake Reyes) 
+## 1.C.3 – OKR 3 
 ### 1.C.1.1 OKR 3 Objective and Key Result
 SEHA's wristbands must quickly and accurately report an individual's ID, medical conditions, and vitals. Hospital staff should be able to use SEHA's app and access this information after syncing with a patient's wristband. Key stakeholders include doctors, security personnel, and patients experiencing health emergencies. Information should be reported based on the permissions given to an individual authorization group. Security personnel should not receive detailed patient records, whereas a doctor requires this information to effectively deliver care. 
 
@@ -54,7 +54,7 @@ SEHA's wristbands must quickly and accurately report an individual's ID, medical
 ### 1.C.3.3 OKR 3 Ethical Impact(s)/Issue(s)
 ### 1.C.3.4 OKR 3 Ethical Safeguards
 
-## 1.C.4 – OKR 4 (James Herrera)
+## 1.C.4 – OKR 4 
 ### 1.C.4.1 OKR 4 Objective and Key Result
 SEHA's services must achieve high customer trust and satisfaction. Key stakeholders include hospital administrators who choose to use our services, doctors, and security personnel. Another group to consider is patients, especially those who experience active medical emergencies or go missing during disasters. Customer trust and satisfaction should be measured for every aspect of service: the app, wristbands, facial recognition checkpoints, and administrator and doctor dashboards.
 
