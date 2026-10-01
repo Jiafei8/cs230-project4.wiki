@@ -20,7 +20,7 @@ Our idea originated from our personal experiences with those who experience chro
 ## 1.B.3 Purpose/Values/Mission
 SEHA's purpose is to ensure that no patient is left behind during emergencies, whether because they're disabled, can't effectively communicate with health personnel, or simply can't seek assistance when disaster strikes. We seek to relieve the extreme administrative burdens faced by hospitals, should they be short-staffed and unequipped to handle crises. Our mission is to use technology for good, addressing public health concerns and caring for those in need. Aside from assisting patients, we aim to offer our services to hospital administrators.
 
-We uphold the "**do no harm**" clause of the Hippocratic Oath. Our services should not unnecessarily put any patient at risk by neglecting their needs. Additionally, we emphasize **confidentiality and data privacy**. We will never share patient data or personal information with third parties. Our services will be accessible to individual hospitals rather than the outside world to prevent data from being exploited for surveillance or identity theft. Different permission groups, like administrators, doctors, and security personnel, will only have access to enough information as they need to care for a patient or locate those in need. Finally, we emphasize **patient consent**. Patients will only be assigned a wristband and have their data used for facial recognition if they explicitly permit signed forms. Should a patient not be able to consent due to extreme medical incapacity, we must gain the permission of their family or caretakers. 
+We uphold the "**do no harm**" clause of the Hippocratic Oath. Our services should not unnecessarily put any patient at risk by neglecting their needs. Additionally, we emphasize **confidentiality and data privacy**. We will never share patient data or personal information with third parties. Our services will be accessible to individual hospitals rather than the company or outside world to prevent data from being exploited for surveillance or identity theft. Different permission groups, like administrators, doctors, and security personnel, will only have access to enough information as they need to care for a patient or locate those in need. Finally, we emphasize **patient consent**. Patients will only be assigned a wristband and have their data used for facial recognition if they explicitly permit signed forms. Should a patient not be able to consent due to extreme medical incapacity, we must gain the permission of their family or caretakers. 
 
 ## 1.B.4 Key Questions
 A key question to ask is whether our services are first and foremost effective at helping patients and hospital staff during emergencies. A way to measure this is to keep a log of those helped during crises. Another way to measure this is to compare the average workload of hospital staff before adopting our services and afterwards. We aim to reduce the work done and stress experienced by staff, not add to it. 
@@ -31,6 +31,12 @@ A final question to ask is whether our technology is accurate. We must ensure th
 
 # 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
 ## 1.C.1 – OKR 1
+### 1.C.1.1 OKR 1 Objective and Key Result
+Our product must be designed to correctly identify patients through facial recognition. Key stakeholders include security personnel and doctors who rely on this data to track down patients and get them care. The patients being scanned are another set of key stakeholders, as well as individuals in the background of any scans. We need to ensure that facial recognition is equitable. It should identify people correctly regardless of race, gender, or any other traits. 
+
+### 1.C.1.2 OKR 1 Metric(s) with Experiment(s)
+### 1.C.1.3 OKR 1 Ethical Impact(s)/Issue(s)
+### 1.C.1.4 OKR 1 Ethical Safeguards
 
 ## 1.C.2 – OKR 2
 
