@@ -40,7 +40,7 @@ SEHA's checkpoints must be designed to accurately identify patients through faci
 
 ## 1.C.2 – OKR 2 (Madhusudhan Sharma)
 ### 1.C.1.1 OKR 2 Objective and Key Result
-SEHA's wristbands and checkpoints should accurately report a patient's location in a hospital. Key stakeholders include security personnel, doctors, and patients who go missing. 
+SEHA's wristbands and checkpoints should accurately report a patient's location in a hospital. The service must be effective for hospitals with complex layouts, including those with multiple floors and courtyards. Key stakeholders include security personnel, doctors, and patients who go missing. 
 
 ### 1.C.1.2 OKR 2 Metric(s) with Experiment(s)
 ### 1.C.1.3 OKR 2 Ethical Impact(s)/Issue(s)
