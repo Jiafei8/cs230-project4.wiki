@@ -6,7 +6,7 @@
 
 SEHA's goals center around helping hospitals locate patients during disasters and assist them during health emergencies. Our service is ideal for hospitals experiencing staffing shortages or caring for large numbers of patients. Our service is also useful for keeping an automatic log of patients' vitals and medical crises.
 
-SEHA will provide safety services for hospitals. Patients will be given smart IoT hospital wristbands with unique IDs. These wristbands will track and monitor a patient's location, vitals, and other health records. Additionally, hospitals using our services will establish checkpoints using security cameras and facial recognition technology to identify patients. These checkpoints will be set up in public areas only, not private patient rooms. During medical emergencies or natural disasters, doctors will easily be able to access this information to locate patients in need and track them down if they are displaced. Checkpoints and wristbands together will ensure redundancy should a checkpoint break or a patient lose their wristband. If a patient suffers a health emergency, their wristband will blink red and notify any hospital staff of their location and condition.
+SEHA will provide safety services for hospitals. Patients will be given smart IoT hospital wristbands with unique IDs. These wristbands will track and monitor a patient's location, vitals, and other health records. Additionally, hospitals using our services will establish checkpoints using security cameras and facial recognition technology to identify patients. These checkpoints will be set up in public areas only, not private patient rooms. During medical emergencies or natural disasters, doctors will easily be able to access this information to locate patients in need and track them down if they are displaced. If a patient suffers a health emergency, their wristband will blink red and notify any hospital staff of their location and condition. Checkpoints and wristbands together will ensure redundancy should checkpoints break, wristbands are lost, or individuals aren't easily recognizable based on their facial features.
 
 Our service also comes with an app for hospital administrators, doctors, and security staff. Hospital administrators will have access to a dashboard where they can view checkpoint and wristband status. Furthermore, they will be able to manage a registry of all patients. Individual doctors will by default have access to a dashboard with information about the patients under their care. A doctor will be able to connect the app to a patient's wristband to pull up and update their medical records. Hospital security staff will have access to patient location data, basic information like their ID, and whether they're in an active emergency, but not personal or medical information. They will have the ability to call doctors or first responders. All three of these groups will be able to see a list of patients who've passed through a checkpoint.
 
@@ -30,16 +30,34 @@ A second key question is how confidentially patient data is stored and whether i
 A final question to ask is whether our technology is accurate. We must ensure that patients' facial features, location, and vitals are detected correctly.
 
 # 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
-## 1.C.1 – OKR 1
+## 1.C.1 – OKR 1 (Elisandra Hampton) 
 ### 1.C.1.1 OKR 1 Objective and Key Result
-Our product must be designed to correctly identify patients through facial recognition. Key stakeholders include security personnel and doctors who rely on this data to track down patients and get them care. The patients being scanned are another set of key stakeholders, as well as individuals in the background of any scans. We need to ensure that facial recognition is equitable. It should identify people correctly regardless of race, gender, or any other traits. 
+SEHA's checkpoints must be designed to accurately identify patients through facial recognition. Key stakeholders include security personnel and doctors who rely on this data to track down patients and get them care. The patients being scanned are another set of key stakeholders, as well as individuals in the background of any scans. We need to ensure that facial recognition is equitable. It should identify people correctly regardless of race, gender, skin tone, disability, or any other traits. 
 
 ### 1.C.1.2 OKR 1 Metric(s) with Experiment(s)
 ### 1.C.1.3 OKR 1 Ethical Impact(s)/Issue(s)
 ### 1.C.1.4 OKR 1 Ethical Safeguards
 
-## 1.C.2 – OKR 2
+## 1.C.2 – OKR 2 (Madhusudhan Sharma)
+### 1.C.1.1 OKR 2 Objective and Key Result
+SEHA's wristbands and checkpoints should accurately report a patient's location in a hospital. Key stakeholders include security personnel, doctors, and patients who go missing. 
 
-## 1.C.3 – OKR 3
+### 1.C.1.2 OKR 2 Metric(s) with Experiment(s)
+### 1.C.1.3 OKR 2 Ethical Impact(s)/Issue(s)
+### 1.C.1.4 OKR 2 Ethical Safeguards
 
-## 1.C.4 – OKR 4
+## 1.C.3 – OKR 3 (Jake Reyes) 
+### 1.C.1.1 OKR 3 Objective and Key Result
+SEHA's wristbands must quickly and accurately report an individual's ID, medical conditions, and vitals. Hospital staff should be able to use SEHA's app and access this information after syncing with a patient's wristband. Key stakeholders include doctors, security personnel, and patients experiencing health emergencies. Information should be reported based on the permissions given to an individual authorization group. Security personnel should not receive detailed patient records, whereas a doctor requires this information to effectively deliver care. 
+
+### 1.C.1.2 OKR 3 Metric(s) with Experiment(s)
+### 1.C.1.3 OKR 3 Ethical Impact(s)/Issue(s)
+### 1.C.1.4 OKR 3 Ethical Safeguards
+
+## 1.C.4 – OKR 4 (James Herrera)
+### 1.C.1.1 OKR 4 Objective and Key Result
+
+
+### 1.C.1.2 OKR 4 Metric(s) with Experiment(s)
+### 1.C.1.3 OKR 4 Ethical Impact(s)/Issue(s)
+### 1.C.1.4 OKR 4 Ethical Safeguards
