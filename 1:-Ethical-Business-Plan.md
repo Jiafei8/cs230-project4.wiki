@@ -30,3 +30,10 @@ A second key question is how patient data can be weaponized by bad actors. We ar
 A final question to ask is whether our technology is accurate. We must ensure that patients' facial features, location, and vitals are detected correctly.
 
 # 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
+## 1.C.1 – OKR 1
+
+## 1.C.2 – OKR 2
+
+## 1.C.3 – OKR 3
+
+## 1.C.4 – OKR 4
