@@ -34,7 +34,7 @@ A final question to ask is whether our technology is accurate. We must ensure th
 # 1.C. Strategy with Ethical Impacts AND Ethical Safeguards:
 ## 1.C.1 – OKR 1 
 ### 1.C.1.1 OKR 1 Objective and Key Result
-SEHA's checkpoints must be designed to accurately identify patients through facial recognition. Key stakeholders include security personnel and doctors who rely on this data to track down patients and get them care. The patients being scanned are another set of key stakeholders, as well as individuals in the background of any scans. We need to ensure that facial recognition is equitable. It should identify people correctly regardless of race, gender, skin tone, disability, or any other traits. 
+SEHA's checkpoints must be designed to accurately identify patients through facial recognition. Key stakeholders include security personnel and doctors who rely on this data to locate patients and get them care. The patients being scanned are another set of key stakeholders. Should they be identified incorrectly, this could lead to confusion between patients and harm done to those who cannot seek adequate care in time. Another set of stakeholders are individuals in the background of each scan. These individuals may include hospital staff, including those who shouldn't have access to SEHA services, like janitors and receptionists. SEHA must not confuse non-patients with patients or include them in a hospital's dataset. We need to ensure that facial recognition is equitable. It should identify people correctly regardless of race, gender, skin tone, disability, or any other traits. 
 
 ### 1.C.1.2 OKR 1 Metric(s) with Experiment(s)
 ### 1.C.1.3 OKR 1 Ethical Impact(s)/Issue(s)
