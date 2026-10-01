@@ -39,25 +39,25 @@ SEHA's checkpoints must be designed to accurately identify patients through faci
 ### 1.C.1.4 OKR 1 Ethical Safeguards
 
 ## 1.C.2 – OKR 2 (Madhusudhan Sharma)
-### 1.C.1.1 OKR 2 Objective and Key Result
+### 1.C.2.1 OKR 2 Objective and Key Result
 SEHA's wristbands and checkpoints should accurately report a patient's location in a hospital. The service must be effective for hospitals with complex layouts, including those with multiple floors and courtyards. Key stakeholders include security personnel, doctors, and patients who go missing. 
 
-### 1.C.1.2 OKR 2 Metric(s) with Experiment(s)
-### 1.C.1.3 OKR 2 Ethical Impact(s)/Issue(s)
-### 1.C.1.4 OKR 2 Ethical Safeguards
+### 1.C.2.2 OKR 2 Metric(s) with Experiment(s)
+### 1.C.2.3 OKR 2 Ethical Impact(s)/Issue(s)
+### 1.C.2.4 OKR 2 Ethical Safeguards
 
 ## 1.C.3 – OKR 3 (Jake Reyes) 
 ### 1.C.1.1 OKR 3 Objective and Key Result
 SEHA's wristbands must quickly and accurately report an individual's ID, medical conditions, and vitals. Hospital staff should be able to use SEHA's app and access this information after syncing with a patient's wristband. Key stakeholders include doctors, security personnel, and patients experiencing health emergencies. Information should be reported based on the permissions given to an individual authorization group. Security personnel should not receive detailed patient records, whereas a doctor requires this information to effectively deliver care. 
 
-### 1.C.1.2 OKR 3 Metric(s) with Experiment(s)
-### 1.C.1.3 OKR 3 Ethical Impact(s)/Issue(s)
-### 1.C.1.4 OKR 3 Ethical Safeguards
+### 1.C.3.2 OKR 3 Metric(s) with Experiment(s)
+### 1.C.3.3 OKR 3 Ethical Impact(s)/Issue(s)
+### 1.C.3.4 OKR 3 Ethical Safeguards
 
 ## 1.C.4 – OKR 4 (James Herrera)
-### 1.C.1.1 OKR 4 Objective and Key Result
+### 1.C.4.1 OKR 4 Objective and Key Result
 SEHA's services must achieve high customer trust and satisfaction. Key stakeholders include hospital administrators who choose to use our services, doctors, and security personnel. Another group to consider is patients, especially those who experience active medical emergencies or go missing during disasters. Customer trust and satisfaction should be measured for every aspect of service: the app, wristbands, facial recognition checkpoints, and administrator and doctor dashboards.
 
-### 1.C.1.2 OKR 4 Metric(s) with Experiment(s)
-### 1.C.1.3 OKR 4 Ethical Impact(s)/Issue(s)
-### 1.C.1.4 OKR 4 Ethical Safeguards
+### 1.C.4.2 OKR 4 Metric(s) with Experiment(s)
+### 1.C.4.3 OKR 4 Ethical Impact(s)/Issue(s)
+### 1.C.4.4 OKR 4 Ethical Safeguards
