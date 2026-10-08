@@ -37,7 +37,7 @@ SEHA's checkpoints must be designed to identify patients through facial recognit
 ### 1.C.1.2 OKR 1 Metric(s) with Experiment(s)
 One metric to measure success is to submit our facial recognition algorithm to the NIST (National Institute of Standards and Technology) every four months to be professionally assessed. According to the widely recognized NIST Facial Recognition Vendor Test (FRVT), two critical errors in facial recognition should be kept to a minimum: the False Negative Identification Rate (FNIR) and False Positive Identification Rate (FPIR). If a facial recognition algorithm has a high FNIR, the algorithm inappropriately reports no match between an individual and an image in its dataset. By contrast, a high FPIR means an algorithm falsely matches an individual and an image. The NIST sets a threshold for false positives at 0.003% and a false negative rate of 0.05%[1]. We should ensure that our facial matching algorithm meets these standards each time we submit our algorithm for an evaluation. NIST also performs separate assessments of accuracy when detecting different demographic groups, recording minimum and maximum error rates. The difference between maximum and minimum FNIR and FPIR rates per demographic group should be <0.01 in line with the highest performing models[2].  
 
-Another method to measure success is to measure elapsed time between 
+Another method to measure success is to measure elapsed time between patient facial detection and a match from the algorithm. Ideally, we should achieve a latency rate less than 100 milliseconds, especially if several scans occur at the same time. An experiment to test latency would be to perform load testing on our 
 
 ### 1.C.1.3 OKR 1 Ethical Impact(s)/Issue(s)
 todo: fill out this section
