@@ -4,7 +4,7 @@
 # 1.B. Long-Term Vision Statement
 ## 1.B.1 Goals
 
-SEHA's goals include helping hospitals locate patients during disasters and assist them during health emergencies. Our service is ideal for hospitals experiencing staffing shortages or caring for large numbers of patients. Our service maintains an automatic log of patients' vitals and medical crises.
+SEHA's goals include helping hospitals locate patients during disasters and assist them during health emergencies. Our service is ideal for hospitals experiencing staffing shortages or caring for large numbers of patients. Our service automatically logs patients' vitals and medical crises.
 
 SEHA will provide safety services to hospitals. Patients will be given smart IoT hospital wristbands with unique IDs. These wristbands will track and monitor a patient’s location, vitals, and other health records. Additionally, hospitals using our services will set up checkpoints using security cameras and facial recognition technology to identify patients. These checkpoints will be set up in public areas, not private patient rooms. On behalf of patients, doctors will upload their image data to the app’s dashboard. During medical emergencies or natural disasters, doctors can easily access this information to locate patients in need and track them down if they are displaced. If a patient suffers a health emergency, their wristband will blink red and notify hospital staff of their location and condition. Checkpoints and wristbands provide redundancy if checkpoints fail or wristbands are lost.
 
