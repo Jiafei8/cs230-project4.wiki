@@ -1,4 +1,4 @@
-# 1. A. Company Name
+# 1.A. Company Name
 **Swans Emergency Health and Safety Alert (SEHA)**
 
 # 1.B. Long-Term Vision Statement
