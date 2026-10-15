@@ -4,4 +4,9 @@ One core value that defines our company is **accessibility**. We want our servic
 # 2. B. Motivation
 
 
-# 2.C. Summary
+# 2. C. Summary
+1. Accessibility 
+2. Responsiveness and speed
+3. Transparency and openness
+4. Caregiving 
+5. Innovation and creativity 
