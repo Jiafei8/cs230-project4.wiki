@@ -61,6 +61,8 @@ SEHA's wristbands and checkpoints should accurately report a patient's location 
 SEHA's wristbands must quickly and accurately report an individual's ID, medical conditions, and vitals. The wristband should blink red in case of an obvious medical emergency; for example, if a patient experiences a stroke. Hospital staff should be able to use SEHA's app and access this information after syncing with a patient's wristband. Key stakeholders include doctors who need to access a detailed log of patient data to effectively deliver care. Hospital staff should also be notified on the SEHA app of patients experiencing an emergency, but they should not receive patients' personal information. Finally, patients are impacted. Should the wristbands lag or take too long to capture patient information, they could be placed in active danger. 
  
 ### 1.C.3.2 OKR 3 Metric(s) with Experiment(s)
+There are multiple devices on the market already that track detailed medical information, be it luxury items suchas smartwatches or purely medical devices like Continous Glucose Monitors. In the case of pure medical devices, many of which track information and data, the wristband will merely take the information that is being tracked and submit to the SEHA profile while taking into consideration any anomoly that may arise before alerting either the person and/or EMS. With the case of luxury items such as smartwatches, pedometers, and fitbits, the device is required to be above the standard of a current apple smartwatch. 
+
 ### 1.C.3.3 OKR 3 Ethical Impact(s)/Issue(s)
 ### 1.C.3.4 OKR 3 Ethical Safeguards
 
