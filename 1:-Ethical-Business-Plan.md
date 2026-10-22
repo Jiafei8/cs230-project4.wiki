@@ -97,6 +97,16 @@ The third issue is consent and unequal access. Rules should be put in place to r
 Severe health effects or work. They are sensitive to privacy concerns since SEHA handles personal health and geographical data. There is a high risk of right to the service being compromised for patients with disabilities, low English language proficiency, or limited access to technology. Cost and liability are high risks with a system failure in hospital. They are also at high risk of privacy problems because:
 they have the responsibility for safeguarding patient records and a high risk of conflict of interest when staffing levels are being squeezed to cut costs, while at the same time keeping patients safe.
 
+Stakeholder | Financial | Privacy | Conflicting interest | Violation of rights
+-- | -- | -- | -- | --
+Patients | High | High | Mid | High
+Hospitals | High | High | High | Mid
+Medical professional | Mid | High | Mid | Mid
+First responder | Mid | Mid | Mid | Mid
+Local police/agencies | Mid | High | High | Mid
+Families | Mid | Mid | Mid | Mid
+SEHA company | High | High | Hing | High
+
 Doctors and healthcare experts are at a high risk of privacy issues as they have access to sensitive records and may be liable for breaches or legal or professional actions that can arise from poor data. Mid-level risk is a problem for first responders as well, since inaccurate locations can waste resources or become dangerous, and their locations and communications can be recorded. Local police and emergency agencies have high privacy and conflicting-interest risks as they could be coerced to utilize biometric data for functions other than the disaster response. Families are at medium risk as it is possible they may get helpful information but also receive private or wrong information. SEHA is at high risk across all categories because if there is a breach, a discriminatory result or a system failure, they could see lawsuits, penalties, loss of contracts and loss of public trust.
 
 ### 1.C.4.4 OKR 4 Ethical Safeguards
