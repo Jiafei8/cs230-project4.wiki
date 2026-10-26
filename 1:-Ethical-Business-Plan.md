@@ -71,7 +71,7 @@ Lastly the wristband must be able to contain a charge that is both easily replac
 ### 1.C.3.3 OKR 3 Ethical Impact(s)/Issue(s)
 The Seha wristband will need to be charged and power which provides the issue of waste byproducts which could lead to enviromental damage. the wristbands are also tracking and sending a massive amount of information from one area to another consistently, which can lead to the issue in regards to privacy. lastly the wristbands have the potential to be hacked and exploited by thirdparties that may not have the best intentions, either using information to cause harm or take information for profit.
 
-vulnerabilities may during data transfers between servers and connectionsm, along with server instability and 
+vulnerabilities may during data transfers between servers of which are able to be breached during a DDOS attack as such the amount of information about patient health can be obtain through illegetimate means. The amount of information sent also presents issues in regards to becoming a signal jammer preventing information from being sent correctly and moderately fast.
 
 Stakeholders | Financial Risk | Privacy Risk | Conflicting Interest Risk
 -- | -- | -- | --
