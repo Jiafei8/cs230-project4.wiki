@@ -79,7 +79,7 @@ SEHA | high | low | mid
 Fire Department | mid | low | mid
 
 ### 1.C.3.4 OKR 3 Ethical Safeguards
-Health related information being sent constantly creates the risk of becoming a signal jammer thus the wristband should make decisions on what gets sent out throughout the day and creates a full report about the paiteints health with the stored data and sends that report to the hospitals or doctors. The information that gets sent should be in regards to abnormal or dangerous states  
+Health related information being sent constantly creates the risk of becoming a signal jammer thus the wristband should make decisions on what gets sent out throughout the day and creates a full report about the paiteints health with the stored data and sends that report to the hospitals or doctors. The information that gets sent should be in regards to abnormal or dangerous health states such as irreguar heartrate over extended period of time, extremely high or low blood pressure.
 
 1. https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/
 
