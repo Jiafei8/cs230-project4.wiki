@@ -62,7 +62,7 @@ Mitigating the risk of data breaches requires creating a detailed incident respo
 
 To address the problem of patient consent, ethics researchers [6] recommend giving individuals the opportunity to opt out of facial recognition, informing people how their biometric data will be stored and used, and notifying people of its presence. When applying this recommendation to SEHA, any hospitals using our services should clearly express in notices given to employees, patients, and visitors that they may end up in the background of a facial recognition scan. Patients should have the opportunity to not upload their facial data to SEHA’s dataset and refuse SEHA’s services. Hospitals partnering with SEHA should regularly send surveys to these individuals to be sent to SEHA to see whether these notices are clear and easy to understand. 95% customer satisfaction will be SEHA’s threshold for a successful consent policy. 
 
-References
+**References**
 * National Institute of Standards and Technology. 2026. Face Recognition Technology Evaluation (FRTE) 1:1 Verification. (October 2026). Retrieved from https://pages.nist.gov/frvt/html/frvt11.html. 
 * National Institute of Standards and Technology. 2020. Facial Recognition Technology (Part III): Ensuring Commercial Transparency & Accuracy. (January 2020). Retrieved from https://www.nist.gov/speech-testimony/facial-recognition-technology-part-iii-ensuring-commercial-transparency-accuracy. 
 * Electronic Frontier Foundation. 2025. The Legal Case Against Ring’s Face Recognition Feature. (November 2025). Retrieved from https://www.eff.org/deeplinks/2025/11/legal-case-against-rings-face-recognition-feature. 
