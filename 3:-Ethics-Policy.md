@@ -11,8 +11,5 @@ Another individual is **Karen DeSalvo**, former chief health advisor at Google. 
 * https://www.emmajcurran.co.uk/ 
 * https://www.healthcaredive.com/news/karen-desalvo-google-chief-health-officer-retire/747201/
 
-# lol
-<figure>
-<img width="801" height="459" alt="Screenshot 2026-10-29 at 2 16 48 PM" src="https://github.com/user-attachments/assets/223a02c4-cc16-416c-b30a-574904729b76" />
-</figure>
+
 
