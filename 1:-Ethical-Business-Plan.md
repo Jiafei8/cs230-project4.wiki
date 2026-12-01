@@ -67,8 +67,23 @@ To address the problem of patient consent, ethics researchers [6] recommend givi
 SEHA's wristbands and checkpoints should accurately report a patient's location in a hospital. The service must be effective for hospitals with complex layouts. It should be able to report what room and floor a patient is currently in. It should also be adaptable for hospitals with complex layouts such as multiple buildings or outdoor spaces. Key stakeholders include hospital staff and doctors who rely on the SEHA app to display patients nearby. Another group of stakeholders is the patients, who need to be tracked in cases of medical emergencies or displacement. We should consider that patients may need assistance to turn the wristbands on and connect them to SEHA. Finally, a stakeholder may be hospital administrators. The administrator dashboard needs to be updated live with the whereabouts of all patients for the purpose of analytics. 
 
 ### 1.C.2.2 OKR 2 Metric(s) with Experiment(s)
+We'd test the app with 10 responders each doing 10 scenarios (so 100 fictional patient records in total). 50 of the scenarios would be run over normal internet connections and 50 over slower connections. We'd time each request and have a clinician verify that the information displayed was in fact for the correct patient.
+
+At least 95 of the encounters need to meet all the criteria in our key result. Timeouts count as failures. Any wrong patient disclosure would need to be investigated prior to any further testing.
+
 ### 1.C.2.3 OKR 2 Ethical Impact(s)/Issue(s)
+A responder looking at allergies should not be able to see the patient's full medical history. An employee could potentially go and look up a patient they knew. You could easily end up with the wrong person's records and that could have a bearing on their treatment.
+
+Stakeholder	                financial	privacy	conflicting interest	violation of rights
+Patients	                high	        high	high	                  high
+Families	                mid	        mid	mid	                  mid
+Providers and responders	high	        low	high	                  mid
+Company and employees	        high	        mid	high	                  mid
+Public agencies	                mid	        low	high	                  mid
+
 ### 1.C.2.4 OKR 2 Ethical Safeguards
+The app would show a very limited summary, would require individual accounts and would go beyond a simple facial match to verify identity. In the case of someone who cannot consent, access would be via a documented and legally permissible emergency process. Emergency access would be logged and subject to a 24 hour review. Temporary copies would be deleted without the hospital originals being removed.
+
 
 ## 1.C.3 – OKR 3 
 ### 1.C.1.1 OKR 3 Objective and Key Result
