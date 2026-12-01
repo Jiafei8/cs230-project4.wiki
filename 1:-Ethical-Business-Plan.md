@@ -72,6 +72,19 @@ We'd test the app with 10 responders, each doing 10 scenarios (so 100 fictional 
 At least 95 of the encounters need to meet all the criteria in our key result. Timeouts count as failures. Any wrong patient disclosure would need to be investigated prior to any further testing.
 
 ### 1.C.2.3 OKR 2 Ethical Impact(s)/Issue(s)
+
+Expected Ethical Risk Table
+<meta charset="utf-8"><b style="font-weight:normal;" id="docs-internal-guid-2b45b76e-7fff-81d2-58f6-e69a5caf2c9d"><p dir="ltr" style="line-height:1.3499999999999999;background-color:#ffffff;margin-top:0pt;margin-bottom:12pt;"></p><div dir="ltr" style="margin-left:0pt;" align="left">
+Stakeholder | Financial | Privacy | Conflict of Interest | Violation of Rights
+-- | -- | -- | -- | --
+Patients | high | high | high | high
+Families | mid | mid | mid | mid
+Providers and responders | high | low | high | mid
+Company and employees | high | mid | high | mid
+Public agencies | mid | low | high | mid
+
+</div></b>
+
 A responder looking at allergies should not be able to see the patient's full medical history. An employee could potentially go and look up a patient they knew. You could easily end up with the wrong person's records and that could have a bearing on their treatment.
 
 ### 1.C.2.4 OKR 2 Ethical Safeguards
