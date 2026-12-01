@@ -34,3 +34,5 @@
 * [3: Ethics Policy](https://github.com/Jiafei8/cs230-project4/wiki/3:-Ethics-Policy)
   * [3.A. Core Items](https://github.com/Jiafei8/cs230-project4/wiki/3:-Ethics-Policy#3a-core-items)
   * [3.B. Board](https://github.com/Jiafei8/cs230-project4/wiki/3:-Ethics-Policy#3b-board)
+* [4: YouTube Presentation](https://github.com/Jiafei8/cs230-project4/wiki/4:-YouTube-Presentation)
+* [5: References](https://github.com/Jiafei8/cs230-project4/wiki/5:-References)
