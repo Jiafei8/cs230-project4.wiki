@@ -4,4 +4,5 @@
 4. American Civil Liberties Union. 2022. ACLU v. Clearview AI. (May 2022). Retrieved from https://www.aclu.org/cases/aclu-v-clearview-ai. 
 5. NSF International. 2024. Preventing a Data Breach. (April 2024). Retrieved from https://www.nsf.org/knowledge-library/preventing-data-breach. 
 6. Wang Xukang, Ying Cheng Wu, Mengjie Zhou, Hongpeng Fu. 2024. Beyond surveillance: privacy, ethics, and regulations in face recognition technology. Frontiers in Big Data 7 (July 2024). https://doi.org/10.3389/fdata.2024.1337465.
-7. Rory Lambe, Maximus Baldwin, Ben O’Grady, Moritz Schumann, Brian Caulfield, Cailbhe Doherty. 2026. The accuracy of Apple Watch measurements: a living systematic review and meta-analysis (January 2026). Retrieved from https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/.
+7. Rory Lambe, Maximus Baldwin, Ben O’Grady, Moritz Schumann, Brian Caulfield, Cailbhe Doherty. 2026. The accuracy of Apple Watch measurements: a living systematic review and meta-analysis. (January 2026). Retrieved from https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/.
+8. Cloudflare. How to prevent DDoS attacks. Retrieved from https://www.cloudflare.com/learning/ddos/how-to-prevent-ddos-attacks/.
