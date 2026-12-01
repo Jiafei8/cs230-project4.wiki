@@ -7,5 +7,5 @@
 7. Rory Lambe, Maximus Baldwin, Ben O’Grady, Moritz Schumann, Brian Caulfield, Cailbhe Doherty. 2026. The accuracy of Apple Watch measurements: a living systematic review and meta-analysis. (January 2026). Retrieved from https://pmc.ncbi.nlm.nih.gov/articles/PMC12823594/.
 8. Cloudflare. How to prevent DDoS attacks. Retrieved from https://www.cloudflare.com/learning/ddos/how-to-prevent-ddos-attacks/.
 9. University of Oxford, Institute for Ethics in AI. Emma Curran. Retrieved from https://www.oxford-aiethics.ox.ac.uk/emma-curran.
-10. Emma Olsom. Healthcare Dive. 2025. Karen DeSalvo, Google’s chief health officer, to retire. (May 2025). Retrieved from https://www.healthcaredive.com/news/karen-desalvo-google-chief-health-officer-retire/747201/.
+10. Emma Olsen. Healthcare Dive. 2025. Karen DeSalvo, Google’s chief health officer, to retire. (May 2025). Retrieved from https://www.healthcaredive.com/news/karen-desalvo-google-chief-health-officer-retire/747201/.
 11. Saint Joseph's University. Journal of Healthcare Ethics & Administration. People. Retrieved from https://www.jheaonline.org/people/.
